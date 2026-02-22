@@ -1,0 +1,136 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #ff6200, #ff8c00);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+/* CARD */
+.login-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* LOGO */
+.logo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo h1 {
+    font-size: 28px;
+    color: #ff6200;
+}
+
+.logo h1 span {
+    color: #000000;
+}
+
+.logo p {
+    font-size: 14px;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* FORM */
+.form-login {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    display: block;
+    color: #333;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #ff6200;
+    outline: none;
+}
+
+/* LINKS */
+.links {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.links a {
+    font-size: 13px;
+    text-decoration: none;
+    color: #ff6200;
+}
+
+/* BUTTON */
+.btn-login {
+    background: #ff6200;
+    color: #fff;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: #e05500;
+}
+
+/* REGISTER */
+.register {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.register a {
+    text-decoration: none;
+    color: #ff6200;
+    font-weight: bold;
+}
+
+/* RESPONSIVO TABLET/DESKTOP */
+@media (min-width: 768px) {
+    body {
+        background: linear-gradient(135deg, #ff6200 50%, #ffffff 50%);
+    }
+
+    .container {
+        max-width: 450px;
+    }
+}
