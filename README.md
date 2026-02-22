@@ -1,16 +1,38 @@
-# React + Vite
+ # 💳 Bank BM - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interface web do **Bank BM**, um banco digital moderno inspirado em grandes bancos como Itaú, C6 e Nubank.
 
-Currently, two official plugins are available:
+Projeto desenvolvido com foco em:
+- Mobile First
+- UI moderna
+- Componentização
+- Integração futura com backend Spring Boot
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- CSS3
+- Framer Motion
+- React Icons
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📱 Funcionalidades atuais
+
+- Tela de Login
+- Dashboard
+- Exibição de saldo
+- Listagem de transações
+- Ações rápidas (Transferir, Receber)
+- Layout responsivo
+
+---
+
+## ⚙️ Como rodar o projeto
+
+```bash
+npm install
+npm run dev
